@@ -1,0 +1,32 @@
+{
+  "name": "node-cross-benchmark",
+  "version": "1.0.0",
+  "description": "跨平台 Node.js 性能基准测试工具，用于对比 Termux / Armbian / PC 的性能差异",
+  "main": "benchmark.js",
+  "bin": {
+    "benchmark": "benchmark.js"
+  },
+  "keywords": [
+    "benchmark",
+    "performance",
+    "nodejs",
+    "cross-platform",
+    "termux",
+    "armbian",
+    "cpu",
+    "memory",
+    "io"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    "benchmark.js"
+  ]
+}
